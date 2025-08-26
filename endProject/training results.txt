@@ -1,0 +1,213 @@
+1. Logistic Regression
+
+  precision    recall  f1-score   support
+
+         0.0       0.80      0.92      0.86       539
+         1.0       0.67      0.43      0.52       211
+
+    accuracy                           0.78       750
+   macro avg       0.74      0.67      0.69       750
+weighted avg       0.77      0.78      0.76       750
+
+------------------------------------------
+Recall : 0.7800
+Precision : 0.7665
+F1 score : 0.7634 
+
+
+Mean accuracy: 72.14%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.85      0.67      0.75       539
+         1.0       0.46      0.70      0.55       211
+
+    accuracy                           0.68       750
+   macro avg       0.65      0.69      0.65       750
+weighted avg       0.74      0.68      0.70       750
+
+------------------------------------------
+Recall : 0.6800
+Precision : 0.7402
+F1 score : 0.6951 
+
+Best mean accuracy: 0.7792592592592593 %
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.80      0.92      0.86       539
+         1.0       0.67      0.43      0.52       211
+
+    accuracy                           0.78       750
+   macro avg       0.74      0.67      0.69       750
+weighted avg       0.77      0.78      0.76       750
+
+------------------------------------------
+Recall : 0.7800
+Precision : 0.7665
+F1 score : 0.7634 
+
+Best mean accuracy: 0.7233887733887734 %
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.86      0.66      0.75       539
+         1.0       0.46      0.73      0.56       211
+
+    accuracy                           0.68       750
+   macro avg       0.66      0.70      0.65       750
+weighted avg       0.75      0.68      0.69       750
+
+------------------------------------------
+Recall : 0.6787
+Precision : 0.7488
+F1 score : 0.6944 
+
+# 2. Decision Tree
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.78      0.77      0.78       539
+         1.0       0.43      0.45      0.44       211
+
+    accuracy                           0.68       750
+   macro avg       0.61      0.61      0.61       750
+weighted avg       0.68      0.68      0.68       750
+
+------------------------------------------
+Recall : 0.6800
+Precision : 0.6828
+F1 score : 0.6813 
+
+Fold 1: Accuracy = 0.8217
+Fold 2: Accuracy = 0.8373
+Fold 3: Accuracy = 0.8404
+Fold 4: Accuracy = 0.8186
+Fold 5: Accuracy = 0.8332
+
+Mean accuracy: 83.02%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.76      0.76      0.76       539
+         1.0       0.39      0.39      0.39       211
+
+    accuracy                           0.66       750
+   macro avg       0.57      0.57      0.57       750
+weighted avg       0.66      0.66      0.66       750
+
+------------------------------------------
+Recall : 0.6560
+Precision : 0.6560
+F1 score : 0.6560 
+
+Best mean accuracy: 0.7794074074074073 %
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.81      0.91      0.86       539
+         1.0       0.67      0.44      0.53       211
+
+    accuracy                           0.78       750
+   macro avg       0.74      0.68      0.69       750
+weighted avg       0.77      0.78      0.76       750
+
+------------------------------------------
+Recall : 0.7800
+Precision : 0.7665
+F1 score : 0.7640 
+
+# 3. Support Vector Machines
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.80      0.91      0.86       539
+         1.0       0.66      0.43      0.52       211
+
+    accuracy                           0.78       750
+   macro avg       0.73      0.67      0.69       750
+weighted avg       0.76      0.78      0.76       750
+
+------------------------------------------
+Recall : 0.7773
+Precision : 0.7632
+F1 score : 0.7605 
+
+Fold 1: Accuracy = 0.7266
+Fold 2: Accuracy = 0.7401
+Fold 3: Accuracy = 0.7354
+Fold 4: Accuracy = 0.7375
+Fold 5: Accuracy = 0.7266
+
+Mean accuracy: 73.33%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.85      0.71      0.77       539
+         1.0       0.47      0.67      0.56       211
+
+    accuracy                           0.70       750
+   macro avg       0.66      0.69      0.66       750
+weighted avg       0.74      0.70      0.71       750
+
+------------------------------------------
+Recall : 0.6987
+Precision : 0.7423
+F1 score : 0.7113 
+
+   precision    recall  f1-score   support
+
+         0.0       0.81      0.91      0.86       539
+         1.0       0.67      0.44      0.53       211
+
+    accuracy                           0.78       750
+   macro avg       0.74      0.68      0.69       750
+weighted avg       0.77      0.78      0.76       750
+
+------------------------------------------
+Recall : 0.7800
+Precision : 0.7665
+F1 score : 0.7640 
+
+Best mean accuracy: 0.7739085239085239 %
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.83      0.76      0.79       539
+         1.0       0.50      0.60      0.54       211
+
+    accuracy                           0.72       750
+   macro avg       0.66      0.68      0.67       750
+weighted avg       0.74      0.72      0.72       750
+
+------------------------------------------
+Recall : 0.7160
+Precision : 0.7360
+F1 score : 0.7235 
+
+# 4. Random Forest
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.79      0.92      0.85       539
+         1.0       0.64      0.38      0.48       211
+
+    accuracy                           0.77       750
+   macro avg       0.72      0.65      0.66       750
+weighted avg       0.75      0.77      0.74       750
+
+------------------------------------------
+Recall : 0.7653
+Precision : 0.7481
+F1 score : 0.7440 
+

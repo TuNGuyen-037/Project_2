@@ -1,0 +1,26 @@
+sex: 1 đối với nữ và 2 đối với nam.
+age: của bệnh nhân.
+classification: kết quả xét nghiệm covid. Giá trị 1-3 có nghĩa là bệnh nhân được chẩn đoán mắc covid ở các
+mức độ khác nhau. 4 trở lên có nghĩa là bệnh nhân không phải là người mang covid hoặc xét nghiệm không đưa ra kết luận.
+patient type: loại chăm sóc mà bệnh nhân nhận được trong đơn vị. 1 đối với đã trở về nhà và 2 đối với nhập viện.
+
+pregnancy:  bệnh nhân có đang mang thai hay không.
+
+
+pneumonia: bệnh nhân đã bị viêm túi khí hay chưa.
+diabetes: bệnh nhân có bị tiểu đường hay không.
+copd: Chỉ ra bệnh nhân có bị bệnh phổi tắc nghẽn mạn tính hay không.
+asthma: bệnh nhân có bị hen suyễn hay không.
+inmsupr: bệnh nhân có bị ức chế miễn dịch hay không.
+hypertension: bệnh nhân có bị tăng huyết áp hay không.
+cardiovascular: bệnh nhân có bị bệnh tim hoặc mạch máu hay không.
+renal chronic: bệnh nhân có bị bệnh thận mãn tính hay không.
+other disease: bệnh nhân có mắc bệnh khác hay không.
+obesity: bệnh nhân có béo phì hay không.
+tobacco: bệnh nhân có phải là người sử dụng thuốc lá hay không.
+
+usmr: Chỉ ra bệnh nhân đã điều trị tại các đơn vị y tế tuyến một, tuyến hai hay tuyến ba.
+medical unit: loại cơ sở của Hệ thống Y tế Quốc gia cung cấp dịch vụ chăm sóc.
+intubed: bệnh nhân có được kết nối với máy thở hay không.
+icu: Chỉ ra bệnh nhân đã được đưa vào Đơn vị Chăm sóc Đặc biệt hay chưa.
+date died: Nếu bệnh nhân tử vong, hãy chỉ ra ngày tử vong và 9999-99-99 nếu không.

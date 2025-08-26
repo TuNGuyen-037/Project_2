@@ -1,0 +1,21 @@
+Thuộc tính (Tiếng Thổ)	Thuộc tính (Tiếng Anh)	Ý nghĩa/Giải thích
+Hasta_ID	Patient_ID	Mã định danh duy nhất của bệnh nhân
+Yaş	Age	Tuổi của bệnh nhân
+Cinsiyet	Gender	Giới tính của bệnh nhân (Nam/Nữ/Khác)
+Eğitim_Seviyesi	Education_Level	Trình độ học vấn của bệnh nhân (ví dụ: Tiểu học, Trung học, Đại học)
+Medeni_Durum	Marital_Status	Tình trạng hôn nhân của bệnh nhân (độc thân, đã kết hôn, ly dị, góa)
+Meslek	Occupation	Nghề nghiệp hoặc công việc hiện tại của bệnh nhân
+Gelir_Düzeyi	Income_Level	Mức thu nhập của bệnh nhân (có thể chia theo nhóm: thấp, trung bình, cao)
+Yaşadığı_Yer	Residence	Nơi cư trú hiện tại của bệnh nhân (thành phố, nông thôn, vùng miền,...)
+Tanı	Diagnosis	Chẩn đoán bệnh chính hoặc các bệnh liên quan của bệnh nhân
+Hastalık_Süresi	Disease_Duration	Thời gian kể từ khi bệnh được chẩn đoán hoặc xuất hiện các triệu chứng
+Hastaneye_Yatış_Sayısı	Hospitalization_Count	Số lần bệnh nhân đã phải nhập viện điều trị
+Ailede_Şizofreni_Öyküsü	Family_History_Schizophrenia	Có tiền sử gia đình mắc bệnh tâm thần phân liệt (có/không)
+Madde_Kullanımı	Substance_Use	Việc sử dụng chất gây nghiện hoặc chất kích thích (rượu, ma túy, thuốc lá...)
+İntihar_Girişimi	Suicide_Attempt	Có từng cố gắng tự tử hay không (có/không)
+Pozitif_Semptom_Skoru	Positive_Symptom_Score	Điểm đánh giá mức độ các triệu chứng tích cực (hallucination, delusions...)
+Negatif_Semptom_Skoru	Negative_Symptom_Score	Điểm đánh giá mức độ các triệu chứng tiêu cực (cô lập xã hội, thiếu động lực...)
+GAF_Skoru	GAF_Score	Điểm đánh giá chức năng tổng thể của bệnh nhân theo thang GAF (Global Assessment of Functioning)
+Sosyal_Destek	Social_Support	Mức độ hỗ trợ xã hội mà bệnh nhân nhận được (gia đình, bạn bè, cộng đồng)
+Stres_Faktörleri	Stress_Factors	Các yếu tố căng thẳng trong cuộc sống bệnh nhân (công việc, gia đình, tài chính...)
+İlaç_Uyumu	Medication_Compliance	Mức độ tuân thủ điều trị thuốc theo chỉ dẫn của bác sĩ

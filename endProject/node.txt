@@ -1,0 +1,13 @@
+Phát hiện nghiêm trọng: RÒ RỈ NHÃN (Data Leakage)
+Các đặc trưng có tương quan cực kỳ cao với nhãn Tanı:
+
+Đặc trưng	Tương quan với Tanı
+Pozitif_Semptom_Skoru	+0.847
+Negatif_Semptom_Skoru	+0.844
+GAF_Skoru	−0.847
+Hastalık_Süresi	+0.831
+Hastaneye_Yatış_Sayısı	+0.801
+
+Pozitif_Semptom_Skoru, Negatif_Semptom_Skoru, GAF_Skoru là những thang đo được sử dụng để đánh giá người đã được xác định mắc bệnh.
+
+Hastalık_Süresi, Hastaneye_Yatış_Sayısı là thông tin chỉ có sau khi người đó đã được chẩn đoán và điều trị một thời gian.

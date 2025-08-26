@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Dự đoán Tâm thần phân liệt</title>
+</head>
+<body>
+    <h1>Dự đoán Tâm thần phân liệt</h1>
+
+    {% if error %}
+        <p style="color:red;">{{ error }}</p>
+    {% endif %}
+
+    {% if result %}
+        <h2>Kết quả dự đoán: {{ result }}</h2>
+        <p>Dự đoán từng mô hình: {{ preds }}</p>
+    {% endif %}
+
+    <form method="POST">
+        <label>Tuổi (Yaş):</label><br>
+        <input type="number" name="Yaş" step="1" required><br>
+
+        <label>Giới tính (Cinsiyet) (0=Nam, 1=Nữ):</label><br>
+        <input type="number" name="Cinsiyet" min="0" max="1" required><br>
+
+        <label>Trình độ học vấn (Eğitim_Seviyesi):</label><br>
+        <input type="number" name="Eğitim_Seviyesi" step="1" required><br>
+
+        <label>Tình trạng hôn nhân (Medeni_Durum):</label><br>
+        <input type="number" name="Medeni_Durum" step="1" required><br>
+
+        <label>Nghề nghiệp (Meslek):</label><br>
+        <input type="number" name="Meslek" step="1" required><br>
+
+        <label>Mức thu nhập (Gelir_Düzeyi):</label><br>
+        <input type="number" name="Gelir_Düzeyi" step="1" required><br>
+
+        <label>Nơi cư trú (Yaşadığı_Yer):</label><br>
+        <input type="number" name="Yaşadığı_Yer" step="1" required><br>
+
+        <label>Tiền sử gia đình (Ailede_Şizofreni_Öyküsü) (0=Không, 1=Có):</label><br>
+        <input type="number" name="Ailede_Şizofreni_Öyküsü" min="0" max="1" required><br>
+
+        <label>Sử dụng chất kích thích (Madde_Kullanımı) (0=Không, 1=Có):</label><br>
+        <input type="number" name="Madde_Kullanımı" min="0" max="1" required><br>
+
+        <label>Từng có ý định tự tử (İntihar_Girişimi) (0=Không, 1=Có):</label><br>
+        <input type="number" name="İntihar_Girişimi" min="0" max="1" required><br>
+
+        <label>Mức độ hỗ trợ xã hội (Sosyal_Destek):</label><br>
+        <input type="number" name="Sosyal_Destek" step="1" required><br>
+
+        <label>Yếu tố stress (Stres_Faktörleri):</label><br>
+        <input type="number" name="Stres_Faktörleri" step="1" required><br>
+
+        <label>Tuân thủ điều trị thuốc (İlaç_Uyumu) (0=Không, 1=Có):</label><br>
+        <input type="number" name="İlaç_Uyumu" min="0" max="1" required><br>
+
+        <br>
+        <input type="submit" value="Dự đoán">
+    </form>
+</body>
+</html>
